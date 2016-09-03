@@ -1,3 +1,3 @@
-SlashNephy/TwitterBot_FrameworkのWikiです。
+`NephyProject/TwitterBot_Framework` のWikiです。
 
-コンテンツを準備しています。
+
