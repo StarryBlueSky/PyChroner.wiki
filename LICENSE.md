@@ -1,4 +1,4 @@
-`NephyProject/PyChroner`には**MITライセンス**が適用されます。
+PyChronerには**MITライセンス**が適用されます。
 以下、MITライセンスの本文です。日本語版と英語版の訳出に相違がある場合は、日本語訳版が優先されます。
 
 ## 日本語版 (Japanese version)
