@@ -1,3 +1,2 @@
-<a href="https://github.com/NephyProject/PyChroner"><img src="https://img.shields.io/badge/Version-v3-brightgreen.svg"></a>
-
-<a href="https://github.com/NephyProject/PyChroner/wiki/ライセンス"><img src="https://img.shields.io/badge/License-MIT-blue.svg">
+[![Python](https://img.shields.io/badge/Python-3.6-blue.svg?style=flat-square)]()  
+[![License](https://img.shields.io/badge/License-MIT%20License-blue.svg?style=flat-square)]()  
